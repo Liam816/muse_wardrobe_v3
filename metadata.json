@@ -1,0 +1,5 @@
+{
+  "name": "Muse: AI Wardrobe",
+  "description": "An elegant AI-powered virtual try-on application allowing users to visualize outfits on their own photos using Gemini and Supabase.",
+  "requestFramePermissions": []
+}
